@@ -4,7 +4,9 @@
       "WebSearch",
       "Bash(python3:*)",
       "Bash(pip3 install:*)",
-      "Bash(jupyter nbconvert:*)"
+      "Bash(jupyter nbconvert:*)",
+      "Bash(python:*)",
+      "Bash(MPLBACKEND=Agg python:*)"
     ]
   }
 }

@@ -23,4 +23,16 @@ pip install numpy scipy scikit-learn matplotlib jupyter
 | 07 | LASSO (L1) | 1996 | [code](01_Regression/07_LASSO/from_scratch.py) | [code](01_Regression/07_LASSO/with_sklearn.py) |
 | 08 | Elastic Net (L1+L2) | 2005 | [code](01_Regression/08_Elastic_Net/from_scratch.py) | [code](01_Regression/08_Elastic_Net/with_sklearn.py) |
 
-*더 많은 알고리즘 카테고리 (Classification, Clustering, Neural Networks 등)는 추가 예정*
+### [02. Classification](02_Classification/)
+| # | 알고리즘 | 연도 | from scratch | sklearn/pytorch |
+|---|---------|------|:---:|:---:|
+| 01 | LDA (Linear Discriminant Analysis) | 1936 | [code](02_Classification/01_LDA/from_scratch.py) | [code](02_Classification/01_LDA/with_sklearn.py) |
+| 02 | KNN (K-Nearest Neighbors) | 1951 | [code](02_Classification/02_KNN/from_scratch.py) | [code](02_Classification/02_KNN/with_sklearn.py) |
+| 03 | Naive Bayes | 1960s | [code](02_Classification/03_Naive_Bayes/from_scratch.py) | [code](02_Classification/03_Naive_Bayes/with_sklearn.py) |
+| 04 | Decision Tree (CART) | 1984 | [code](02_Classification/04_Decision_Tree/from_scratch.py) | [code](02_Classification/04_Decision_Tree/with_sklearn.py) |
+| 05 | SVM (Support Vector Machine) | 1995 | [code](02_Classification/05_SVM/from_scratch.py) | [code](02_Classification/05_SVM/with_sklearn.py) |
+| 06 | AdaBoost | 1997 | [code](02_Classification/06_AdaBoost/from_scratch.py) | [code](02_Classification/06_AdaBoost/with_sklearn.py) |
+| 07 | Random Forest | 2001 | [code](02_Classification/07_Random_Forest/from_scratch.py) | [code](02_Classification/07_Random_Forest/with_sklearn.py) |
+| 08 | Gradient Boosting / XGBoost | 2001/2016 | [code](02_Classification/08_Gradient_Boosting/from_scratch.py) | [code](02_Classification/08_Gradient_Boosting/with_sklearn.py) |
+
+*더 많은 알고리즘 카테고리 (Clustering, Neural Networks 등)는 추가 예정*
